@@ -63,7 +63,7 @@
         <p><strong>Package / Bundle ID:</strong> com.chnews.one</p>
         <p><strong>Developer:</strong> DDONTTI STUDIO</p>
         <p><strong>Contact:</strong> <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a></p>
-        <p><strong>Last updated:</strong> 2026-11-12</p>
+        <p><strong>Last updated:</strong> 2026-12-03</p>
     </div>
 
     <h2>1. TL;DR</h2>
@@ -98,9 +98,9 @@
             </tr>
             <tr>
                 <td>VOA Chinese · Wikipedia</td>
-                <td>News article bodies</td>
-                <td>When you open an article whose text is not already stored on your device</td>
-                <td>IP address, the article identifier requested</td>
+                <td>News articles and article text</td>
+                <td>At app launch or when news is refreshed, if the curated list above falls short; and when you open an article whose text is not already stored on your device</td>
+                <td>IP address, the page or article requested</td>
             </tr>
             <tr>
                 <td><code>translate.googleapis.com</code> · <code>translate.google.com</code> (Google Translate)</td>
@@ -122,7 +122,7 @@
 
     <h2>5. Permissions</h2>
     <p><strong>iOS:</strong> the app requests no sensitive permissions (camera, microphone, location, contacts, photos) and no tracking (ATT) permission. It uses the background-audio mode so user-initiated learning audio (sentence MP3, full-chapter playback, article TTS) can keep playing with the screen off and show lock-screen transport controls.</p>
-    <p><strong>Notification permission:</strong> the daily "Today's Sentence" reminder is on by default, and the app asks for notification permission after you dismiss the daily sentence popup, or when you turn the reminder on in Settings. These are <strong>local notifications generated on your device</strong> — nothing is sent to a server and nothing arrives via a push service. You can turn them off at any time in the app's settings, and declining the permission leaves every other feature working. No marketing notifications are ever sent.</p>
+    <p><strong>Notification permission:</strong> the daily "Today's Sentence" reminder is on by default, and the app asks for notification permission after you dismiss the daily sentence popup, or when you open the app's Settings screen or turn the reminder on there. These are <strong>local notifications generated on your device</strong> — nothing is sent to a server and nothing arrives via a push service. You can turn them off at any time in the app's settings, and declining the permission leaves every other feature working. No marketing notifications are ever sent.</p>
     <p><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code> (normal), <code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> (media-playback type), <code>RECEIVE_BOOT_COMPLETED</code> (to restore the scheduled study reminder after a reboot), and the Android 13+ runtime permission <code>POST_NOTIFICATIONS</code> (used to show the daily "Today's Sentence" reminder — the now-playing card shown during audio is a media-session notification that appears regardless of this permission). No other dangerous permissions are requested, and no marketing notifications are sent.</p>
 
     <h2>6. Text-to-speech</h2>
@@ -171,7 +171,7 @@
         <p><strong>개발자:</strong> DDONTTI STUDIO</p>
         <p><strong>문의:</strong> <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a></p>
         <p><strong>개인정보 보호 담당:</strong> DDONTTI STUDIO · <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a> (개인정보 관련 문의·고충 처리)</p>
-        <p><strong>최종 수정일:</strong> 2026-11-12</p>
+        <p><strong>최종 수정일:</strong> 2026-12-03</p>
     </div>
 
     <h2>1. 한 줄 요약</h2>
@@ -206,9 +206,9 @@
             </tr>
             <tr>
                 <td>VOA 中文 · 维基百科 (Wikipedia)</td>
-                <td>뉴스 기사 본문 가져오기</td>
-                <td>기기에 저장되지 않은 기사를 열 때</td>
-                <td>IP 주소, 요청한 기사 식별자</td>
+                <td>뉴스 기사 내려받기</td>
+                <td>앱 실행 시 또는 뉴스를 새로 고칠 때 위 목록이 부족한 경우, 그리고 본문이 기기에 저장되지 않은 기사를 열 때</td>
+                <td>IP 주소, 요청한 페이지·기사</td>
             </tr>
             <tr>
                 <td><code>translate.googleapis.com</code> · <code>translate.google.com</code> (Google 번역)</td>
@@ -230,7 +230,7 @@
 
     <h2>5. 권한</h2>
     <p><strong>iOS:</strong> 위험 권한(카메라·마이크·위치·연락처·사진)을 요청하지 않으며 추적 권한(ATT)도 요청하지 않습니다. 사용자가 시작한 학습 오디오(문장 MP3, 통째 듣기, 기사 TTS)를 화면이 꺼진 상태에서도 재생하고 잠금화면 미디어 컨트롤을 표시하기 위해 백그라운드 오디오 모드를 사용합니다.</p>
-    <p><strong>알림 권한:</strong> "오늘의 문장" 일일 알림은 기본적으로 켜져 있으며, 알림 권한은 오늘의 문장 팝업을 닫은 뒤 또는 설정에서 알림을 켤 때 요청됩니다. 이 알림은 <strong>기기 내부에서 생성되는 로컬 알림</strong>이며, 서버로 전송되는 정보나 푸시 서비스를 통해 수신되는 정보가 없습니다. 앱 설정에서 언제든 끌 수 있고, 권한을 거부해도 나머지 기능은 정상 동작합니다. 마케팅성 알림은 보내지 않습니다.</p>
+    <p><strong>알림 권한:</strong> "오늘의 문장" 일일 알림은 기본적으로 켜져 있으며, 알림 권한은 오늘의 문장 팝업을 닫은 뒤, 또는 앱 설정 화면을 열거나 그곳에서 알림을 켤 때 요청됩니다. 이 알림은 <strong>기기 내부에서 생성되는 로컬 알림</strong>이며, 서버로 전송되는 정보나 푸시 서비스를 통해 수신되는 정보가 없습니다. 앱 설정에서 언제든 끌 수 있고, 권한을 거부해도 나머지 기능은 정상 동작합니다. 마케팅성 알림은 보내지 않습니다.</p>
     <p><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code>(일반), <code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>(미디어 재생 유형), <code>RECEIVE_BOOT_COMPLETED</code>(재부팅 후 학습 리마인더 예약 복원), 그리고 Android 13+ 런타임 권한 <code>POST_NOTIFICATIONS</code>('오늘의 문장' 일일 리마인더 표시용 — 오디오 재생 중 표시되는 재생 알림은 미디어 세션 알림이라 이 권한과 무관하게 표시됨)를 선언합니다. 카메라·마이크·위치·연락처·저장공간 등 다른 위험 권한은 일체 요청하지 않으며, 마케팅성 알림은 보내지 않습니다.</p>
 
     <h2>6. 음성 합성 (TTS)</h2>
@@ -280,7 +280,7 @@
         <p><strong>パッケージ／バンドルID：</strong> com.chnews.one</p>
         <p><strong>開発者：</strong> DDONTTI STUDIO</p>
         <p><strong>お問い合わせ：</strong> <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a></p>
-        <p><strong>最終更新日：</strong> 2026-11-12</p>
+        <p><strong>最終更新日：</strong> 2026-12-03</p>
     </div>
 
     <h2>1. かんたんに言うと</h2>
@@ -315,9 +315,9 @@
             </tr>
             <tr>
                 <td>VOA 中文 · Wikipedia</td>
-                <td>ニュース記事の本文</td>
-                <td>本文がまだ端末に保存されていない記事を開いたとき</td>
-                <td>IPアドレス、リクエストした記事の識別子</td>
+                <td>ニュース記事の取得</td>
+                <td>アプリ起動時やニュースの更新時に上記のリストが不足している場合、および本文がまだ端末に保存されていない記事を開いたとき</td>
+                <td>IPアドレス、リクエストしたページ・記事</td>
             </tr>
             <tr>
                 <td><code>translate.googleapis.com</code> · <code>translate.google.com</code>（Google翻訳）</td>
@@ -339,8 +339,8 @@
 
     <h2>5. 権限</h2>
     <p><strong>iOS：</strong>このアプリは、機微な権限（カメラ、マイク、位置情報、連絡先、写真）もトラッキング（ATT）権限も要求しません。バックグラウンドオーディオモードを使用しており、ユーザーが開始した学習音声（文のMP3、チャプター通し再生、記事のTTS）を画面オフのまま再生し続け、ロック画面に再生コントロールを表示できます。</p>
-    <p><strong>通知の権限：</strong>毎日の「今日の一文」リマインダーは初期設定でオンになっており、「今日の一文」のポップアップを閉じたあと、または設定でリマインダーをオンにしたときに、アプリが通知の許可をお願いします。これらは<strong>端末上で生成されるローカル通知</strong>であり、サーバーに何かが送信されることも、プッシュサービス経由で届くこともありません。アプリの設定でいつでもオフにでき、許可しなくても他のすべての機能はそのまま使えます。マーケティング通知が送られることは一切ありません。</p>
-    <p><strong>Android：</strong><code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>、<code>VIBRATE</code>（通常権限）、<code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>（メディア再生タイプ）、<code>RECEIVE_BOOT_COMPLETED</code>（再起動後に予約済みの学習リマインダーを復元するため）、およびAndroid 13以降のランタイム権限<code>POST_NOTIFICATIONS</code>（毎日の「今日の一文」リマインダーの表示に使用 — 音声再生中に表示される再生中カードはメディアセッション通知のため、この権限に関係なく表示されます）。これ以外の危険な権限は要求せず、マーケティング通知も送信しません。</p>
+    <p><strong>通知の権限：</strong>毎日の「今日の文」リマインダーは初期設定でオンになっており、「今日の文」のポップアップを閉じたあと、またはアプリの設定画面を開いたときやそこでリマインダーをオンにしたときに、アプリが通知の許可をお願いします。これらは<strong>端末上で生成されるローカル通知</strong>であり、サーバーに何かが送信されることも、プッシュサービス経由で届くこともありません。アプリの設定でいつでもオフにでき、許可しなくても他のすべての機能はそのまま使えます。マーケティング通知が送られることは一切ありません。</p>
+    <p><strong>Android：</strong><code>INTERNET</code>、<code>ACCESS_NETWORK_STATE</code>、<code>VIBRATE</code>（通常権限）、<code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>（メディア再生タイプ）、<code>RECEIVE_BOOT_COMPLETED</code>（再起動後に予約済みの学習リマインダーを復元するため）、およびAndroid 13以降のランタイム権限<code>POST_NOTIFICATIONS</code>（毎日の「今日の文」リマインダーの表示に使用 — 音声再生中に表示される再生中カードはメディアセッション通知のため、この権限に関係なく表示されます）。これ以外の危険な権限は要求せず、マーケティング通知も送信しません。</p>
 
     <h2>6. 音声読み上げ（TTS）</h2>
     <p>記事の読み上げと文の音声には、OSの端末内TTSエンジン（iOS AVSpeechSynthesizer／Android TTS）と同梱のMP3ファイルを使用します。<strong>音声合成はすべて端末内で行われ</strong>、クラウドのTTSサービスに音声が送信されることはありません。</p>
@@ -387,7 +387,7 @@
         <p><strong>Package / Bundle-ID:</strong> com.chnews.one</p>
         <p><strong>Entwickler:</strong> DDONTTI STUDIO</p>
         <p><strong>Kontakt:</strong> <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a></p>
-        <p><strong>Zuletzt aktualisiert:</strong> 2026-11-12</p>
+        <p><strong>Zuletzt aktualisiert:</strong> 2026-12-03</p>
     </div>
 
     <h2>1. Das Wichtigste in Kürze</h2>
@@ -422,9 +422,9 @@
             </tr>
             <tr>
                 <td>VOA 中文 · Wikipedia</td>
-                <td>Volltexte von Nachrichtenartikeln</td>
-                <td>Wenn du einen Artikel öffnest, dessen Text noch nicht auf deinem Gerät gespeichert ist</td>
-                <td>IP-Adresse, die Kennung des angeforderten Artikels</td>
+                <td>Nachrichtenartikel und ihre Volltexte</td>
+                <td>Beim Start der App oder beim Aktualisieren der Nachrichten, falls die oben genannte Liste nicht ausreicht, sowie wenn du einen Artikel öffnest, dessen Text noch nicht auf deinem Gerät gespeichert ist</td>
+                <td>IP-Adresse, die angeforderte Seite bzw. der angeforderte Artikel</td>
             </tr>
             <tr>
                 <td><code>translate.googleapis.com</code> · <code>translate.google.com</code> (Google Übersetzer)</td>
@@ -446,7 +446,7 @@
 
     <h2>5. Berechtigungen</h2>
     <p><strong>iOS:</strong> die App fordert keine sensiblen Berechtigungen an (Kamera, Mikrofon, Standort, Kontakte, Fotos) und keine Tracking-Berechtigung (ATT). Sie nutzt den Hintergrund-Audio-Modus, damit von dir gestartetes Lern-Audio (Satz-MP3s, Kapitel-Wiedergabe, Artikel-TTS) bei ausgeschaltetem Bildschirm weiterläuft und die Wiedergabesteuerung auf dem Sperrbildschirm angezeigt wird.</p>
-    <p><strong>Mitteilungsberechtigung:</strong> die tägliche Erinnerung „Satz des Tages" ist standardmäßig aktiviert, und die App fragt nach der Mitteilungsberechtigung, nachdem du das Popup mit dem täglichen Satz geschlossen hast oder wenn du die Erinnerung in den Einstellungen einschaltest. Es handelt sich um <strong>lokale Mitteilungen, die auf deinem Gerät erzeugt werden</strong> — nichts wird an einen Server gesendet und nichts kommt über einen Push-Dienst an. Du kannst sie jederzeit in den App-Einstellungen ausschalten, und wenn du die Berechtigung ablehnst, funktionieren alle anderen Funktionen weiterhin. Marketing-Mitteilungen werden niemals versendet.</p>
+    <p><strong>Mitteilungsberechtigung:</strong> die tägliche Erinnerung „Satz des Tages" ist standardmäßig aktiviert, und die App fragt nach der Mitteilungsberechtigung, nachdem du das Popup mit dem täglichen Satz geschlossen hast oder wenn du die Einstellungen der App öffnest oder die Erinnerung dort einschaltest. Es handelt sich um <strong>lokale Mitteilungen, die auf deinem Gerät erzeugt werden</strong> — nichts wird an einen Server gesendet und nichts kommt über einen Push-Dienst an. Du kannst sie jederzeit in den App-Einstellungen ausschalten, und wenn du die Berechtigung ablehnst, funktionieren alle anderen Funktionen weiterhin. Marketing-Mitteilungen werden niemals versendet.</p>
     <p><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code> (normal), <code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> (Typ Medienwiedergabe), <code>RECEIVE_BOOT_COMPLETED</code> (um die geplante Lern-Erinnerung nach einem Neustart wiederherzustellen) sowie die Android-13+-Laufzeitberechtigung <code>POST_NOTIFICATIONS</code> (für die tägliche Erinnerung „Satz des Tages" — die während der Audiowiedergabe angezeigte Now-Playing-Karte ist eine Media-Session-Mitteilung, die unabhängig von dieser Berechtigung erscheint). Weitere gefährliche Berechtigungen werden nicht angefordert, und es werden keine Marketing-Mitteilungen versendet.</p>
 
     <h2>6. Sprachausgabe (Text-to-Speech)</h2>
@@ -494,7 +494,7 @@
         <p><strong>Identifiant de paquet / Bundle ID :</strong> com.chnews.one</p>
         <p><strong>Développeur :</strong> DDONTTI STUDIO</p>
         <p><strong>Contact :</strong> <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a></p>
-        <p><strong>Dernière mise à jour :</strong> 2026-11-12</p>
+        <p><strong>Dernière mise à jour :</strong> 2026-12-03</p>
     </div>
 
     <h2>1. L'essentiel en bref</h2>
@@ -529,9 +529,9 @@
             </tr>
             <tr>
                 <td>VOA 中文 · Wikipédia</td>
-                <td>Corps des articles de presse</td>
-                <td>Lorsque vous ouvrez un article dont le texte n'est pas déjà stocké sur votre appareil</td>
-                <td>Adresse IP, identifiant de l'article demandé</td>
+                <td>Articles de presse et leur texte intégral</td>
+                <td>Au lancement de l'application ou lors de l'actualisation des actualités, si la liste ci-dessus est insuffisante, ainsi que lorsque vous ouvrez un article dont le texte n'est pas déjà stocké sur votre appareil</td>
+                <td>Adresse IP, page ou article demandé</td>
             </tr>
             <tr>
                 <td><code>translate.googleapis.com</code> · <code>translate.google.com</code> (Google Traduction)</td>
@@ -553,7 +553,7 @@
 
     <h2>5. Autorisations</h2>
     <p><strong>iOS :</strong> l'application ne demande aucune autorisation sensible (appareil photo, microphone, localisation, contacts, photos) ni aucune autorisation de suivi (ATT). Elle utilise le mode audio en arrière-plan afin que l'audio d'apprentissage lancé par l'utilisateur (MP3 de phrases, lecture de chapitre complet, TTS d'articles) puisse continuer avec l'écran éteint et afficher les commandes de lecture sur l'écran de verrouillage.</p>
-    <p><strong>Autorisation de notification :</strong> le rappel quotidien « Phrase du jour » est activé par défaut, et l'application demande l'autorisation de notification après la fermeture de la fenêtre de la phrase du jour, ou lorsque vous activez le rappel dans les Réglages. Il s'agit de <strong>notifications locales générées sur votre appareil</strong> — rien n'est envoyé à un serveur et rien n'arrive via un service push. Vous pouvez les désactiver à tout moment dans les réglages de l'application, et toutes les autres fonctionnalités restent opérationnelles même si vous refusez l'autorisation. Aucune notification marketing n'est jamais envoyée.</p>
+    <p><strong>Autorisation de notification :</strong> le rappel quotidien « Phrase du jour » est activé par défaut, et l'application demande l'autorisation de notification après la fermeture de la fenêtre de la phrase du jour, ou lorsque vous ouvrez les Réglages de l'application ou y activez le rappel. Il s'agit de <strong>notifications locales générées sur votre appareil</strong> — rien n'est envoyé à un serveur et rien n'arrive via un service push. Vous pouvez les désactiver à tout moment dans les réglages de l'application, et toutes les autres fonctionnalités restent opérationnelles même si vous refusez l'autorisation. Aucune notification marketing n'est jamais envoyée.</p>
     <p><strong>Android :</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code> (normale), <code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> (type lecture multimédia), <code>RECEIVE_BOOT_COMPLETED</code> (pour restaurer le rappel d'étude programmé après un redémarrage), et l'autorisation d'exécution Android 13+ <code>POST_NOTIFICATIONS</code> (utilisée pour afficher le rappel quotidien « Phrase du jour » — la carte de lecture en cours affichée pendant l'audio est une notification de session multimédia qui apparaît indépendamment de cette autorisation). Aucune autre autorisation dangereuse n'est demandée, et aucune notification marketing n'est envoyée.</p>
 
     <h2>6. Synthèse vocale</h2>
@@ -601,7 +601,7 @@
         <p><strong>Package / Bundle ID:</strong> com.chnews.one</p>
         <p><strong>Sviluppatore:</strong> DDONTTI STUDIO</p>
         <p><strong>Contatto:</strong> <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a></p>
-        <p><strong>Ultimo aggiornamento:</strong> 2026-11-12</p>
+        <p><strong>Ultimo aggiornamento:</strong> 2026-12-03</p>
     </div>
 
     <h2>1. In breve</h2>
@@ -636,9 +636,9 @@
             </tr>
             <tr>
                 <td>VOA 中文 · Wikipedia</td>
-                <td>Testo integrale degli articoli di notizie</td>
-                <td>Quando apri un articolo il cui testo non è già memorizzato sul tuo dispositivo</td>
-                <td>Indirizzo IP, l'identificatore dell'articolo richiesto</td>
+                <td>Articoli di notizie e il loro testo integrale</td>
+                <td>All'avvio dell'app o quando si aggiornano le notizie, se la lista qui sopra non basta, e quando apri un articolo il cui testo non è già memorizzato sul tuo dispositivo</td>
+                <td>Indirizzo IP, la pagina o l'articolo richiesto</td>
             </tr>
             <tr>
                 <td><code>translate.googleapis.com</code> · <code>translate.google.com</code> (Google Traduttore)</td>
@@ -660,7 +660,7 @@
 
     <h2>5. Autorizzazioni</h2>
     <p><strong>iOS:</strong> l'app non richiede autorizzazioni sensibili (fotocamera, microfono, posizione, contatti, foto) né l'autorizzazione al tracciamento (ATT). Utilizza la modalità audio in background affinché l'audio di apprendimento avviato dall'utente (MP3 delle frasi, riproduzione del capitolo intero, TTS degli articoli) possa continuare a schermo spento e mostrare i controlli di riproduzione nella schermata di blocco.</p>
-    <p><strong>Autorizzazione alle notifiche:</strong> il promemoria giornaliero "Frase del giorno" è attivo per impostazione predefinita e l'app richiede l'autorizzazione alle notifiche dopo che chiudi il popup della frase del giorno, oppure quando attivi il promemoria nelle Impostazioni. Si tratta di <strong>notifiche locali generate sul tuo dispositivo</strong> — nulla viene inviato a un server e nulla arriva tramite un servizio push. Puoi disattivarle in qualsiasi momento nelle impostazioni dell'app, e rifiutare l'autorizzazione non pregiudica nessun'altra funzione. Non viene mai inviata alcuna notifica di marketing.</p>
+    <p><strong>Autorizzazione alle notifiche:</strong> il promemoria giornaliero "Frase del giorno" è attivo per impostazione predefinita e l'app richiede l'autorizzazione alle notifiche dopo che chiudi il popup della frase del giorno, oppure quando apri le Impostazioni dell'app o vi attivi il promemoria. Si tratta di <strong>notifiche locali generate sul tuo dispositivo</strong> — nulla viene inviato a un server e nulla arriva tramite un servizio push. Puoi disattivarle in qualsiasi momento nelle impostazioni dell'app, e rifiutare l'autorizzazione non pregiudica nessun'altra funzione. Non viene mai inviata alcuna notifica di marketing.</p>
     <p><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code> (normale), <code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> (tipo riproduzione multimediale), <code>RECEIVE_BOOT_COMPLETED</code> (per ripristinare il promemoria di studio programmato dopo un riavvio) e l'autorizzazione runtime di Android 13+ <code>POST_NOTIFICATIONS</code> (usata per mostrare il promemoria giornaliero "Frase del giorno" — la scheda di riproduzione mostrata durante l'audio è una notifica di media session che appare indipendentemente da questa autorizzazione). Non viene richiesta nessun'altra autorizzazione pericolosa e non viene inviata alcuna notifica di marketing.</p>
 
     <h2>6. Sintesi vocale (TTS)</h2>
@@ -708,7 +708,7 @@
         <p><strong>ID de paquete / Bundle ID:</strong> com.chnews.one</p>
         <p><strong>Desarrollador:</strong> DDONTTI STUDIO</p>
         <p><strong>Contacto:</strong> <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a></p>
-        <p><strong>Última actualización:</strong> 2026-11-12</p>
+        <p><strong>Última actualización:</strong> 2026-12-03</p>
     </div>
 
     <h2>1. Resumen</h2>
@@ -743,9 +743,9 @@
             </tr>
             <tr>
                 <td>VOA 中文 · Wikipedia</td>
-                <td>Cuerpo de los artículos de noticias</td>
-                <td>Cuando abres un artículo cuyo texto aún no está guardado en tu dispositivo</td>
-                <td>Dirección IP, el identificador del artículo solicitado</td>
+                <td>Artículos de noticias y su texto completo</td>
+                <td>Al iniciar la app o al actualizar las noticias, si la lista anterior no es suficiente, y cuando abres un artículo cuyo texto aún no está guardado en tu dispositivo</td>
+                <td>Dirección IP, la página o el artículo solicitado</td>
             </tr>
             <tr>
                 <td><code>translate.googleapis.com</code> · <code>translate.google.com</code> (Google Translate)</td>
@@ -767,7 +767,7 @@
 
     <h2>5. Permisos</h2>
     <p><strong>iOS:</strong> la app no solicita ningún permiso sensible (cámara, micrófono, ubicación, contactos, fotos) ni el permiso de rastreo (ATT). Usa el modo de audio en segundo plano para que el audio de aprendizaje iniciado por ti (MP3 de frases, reproducción de capítulos completos, TTS de artículos) pueda seguir sonando con la pantalla apagada y mostrar los controles de reproducción en la pantalla de bloqueo.</p>
-    <p><strong>Permiso de notificaciones:</strong> el recordatorio diario de la "Frase del día" está activado de forma predeterminada, y la app pide el permiso de notificaciones después de que cierres la ventana de la frase diaria, o cuando activas el recordatorio en Ajustes. Son <strong>notificaciones locales generadas en tu dispositivo</strong>: no se envía nada a ningún servidor y nada llega a través de un servicio push. Puedes desactivarlas en cualquier momento en los ajustes de la app, y rechazar el permiso no afecta a ninguna otra función. Nunca se envían notificaciones de marketing.</p>
+    <p><strong>Permiso de notificaciones:</strong> el recordatorio diario de la "Frase del día" está activado de forma predeterminada, y la app pide el permiso de notificaciones después de que cierres la ventana de la frase diaria, o cuando abres los Ajustes de la app o activas allí el recordatorio. Son <strong>notificaciones locales generadas en tu dispositivo</strong>: no se envía nada a ningún servidor y nada llega a través de un servicio push. Puedes desactivarlas en cualquier momento en los ajustes de la app, y rechazar el permiso no afecta a ninguna otra función. Nunca se envían notificaciones de marketing.</p>
     <p><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code> (normal), <code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> (tipo reproducción multimedia), <code>RECEIVE_BOOT_COMPLETED</code> (para restaurar el recordatorio de estudio programado tras un reinicio) y el permiso en tiempo de ejecución de Android 13+ <code>POST_NOTIFICATIONS</code> (usado para mostrar el recordatorio diario de la "Frase del día" — la tarjeta de reproducción que aparece durante el audio es una notificación de sesión multimedia que se muestra independientemente de este permiso). No se solicita ningún otro permiso peligroso y no se envían notificaciones de marketing.</p>
 
     <h2>6. Texto a voz</h2>
@@ -815,7 +815,7 @@
         <p><strong>Package / Bundle ID:</strong> com.chnews.one</p>
         <p><strong>Nhà phát triển:</strong> DDONTTI STUDIO</p>
         <p><strong>Liên hệ:</strong> <a href="mailto:ddontti_studio@outlook.kr">ddontti_studio@outlook.kr</a></p>
-        <p><strong>Cập nhật lần cuối:</strong> 2026-11-12</p>
+        <p><strong>Cập nhật lần cuối:</strong> 2026-12-03</p>
     </div>
 
     <h2>1. Tóm tắt nhanh</h2>
@@ -850,9 +850,9 @@
             </tr>
             <tr>
                 <td>VOA 中文 · Wikipedia</td>
-                <td>Nội dung bài báo tin tức</td>
-                <td>Khi bạn mở một bài báo mà nội dung chưa được lưu sẵn trên thiết bị</td>
-                <td>Địa chỉ IP, mã định danh của bài báo được yêu cầu</td>
+                <td>Bài báo tin tức và nội dung bài báo</td>
+                <td>Khi khởi động ứng dụng hoặc khi làm mới tin tức, nếu danh sách ở trên không đủ, và khi bạn mở một bài báo mà nội dung chưa được lưu sẵn trên thiết bị</td>
+                <td>Địa chỉ IP, trang hoặc bài báo được yêu cầu</td>
             </tr>
             <tr>
                 <td><code>translate.googleapis.com</code> · <code>translate.google.com</code> (Google Dịch)</td>
@@ -874,8 +874,8 @@
 
     <h2>5. Quyền truy cập</h2>
     <p><strong>iOS:</strong> ứng dụng không yêu cầu quyền nhạy cảm nào (máy ảnh, micrô, vị trí, danh bạ, ảnh) và không yêu cầu quyền theo dõi (ATT). Ứng dụng dùng chế độ phát âm thanh nền để âm thanh học tập do bạn khởi phát (MP3 câu, phát cả chương, TTS bài báo) có thể tiếp tục phát khi tắt màn hình và hiển thị nút điều khiển trên màn hình khóa.</p>
-    <p><strong>Quyền thông báo:</strong> lời nhắc "Câu của hôm nay" hằng ngày được bật mặc định, và ứng dụng sẽ hỏi quyền thông báo sau khi bạn đóng cửa sổ "Câu của hôm nay", hoặc khi bạn bật lời nhắc trong Cài đặt. Đây là <strong>thông báo cục bộ được tạo ngay trên thiết bị của bạn</strong> — không có gì được gửi tới máy chủ và không có gì đến qua dịch vụ đẩy thông báo. Bạn có thể tắt bất cứ lúc nào trong cài đặt của ứng dụng, và việc từ chối quyền này không ảnh hưởng đến mọi tính năng khác. Không bao giờ có thông báo quảng cáo nào được gửi.</p>
-    <p><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code> (loại thông thường), <code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> (loại phát phương tiện), <code>RECEIVE_BOOT_COMPLETED</code> (để khôi phục lời nhắc học đã hẹn giờ sau khi khởi động lại máy), và quyền lúc chạy trên Android 13+ <code>POST_NOTIFICATIONS</code> (dùng để hiển thị lời nhắc "Câu của hôm nay" hằng ngày — thẻ đang phát hiển thị khi phát âm thanh là thông báo phiên phương tiện, xuất hiện bất kể quyền này). Không có quyền nguy hiểm nào khác được yêu cầu, và không có thông báo quảng cáo nào được gửi.</p>
+    <p><strong>Quyền thông báo:</strong> lời nhắc "Câu hôm nay" hằng ngày được bật mặc định, và ứng dụng sẽ hỏi quyền thông báo sau khi bạn đóng cửa sổ "Câu hôm nay", hoặc khi bạn mở màn hình Cài đặt của ứng dụng hay bật lời nhắc tại đó. Đây là <strong>thông báo cục bộ được tạo ngay trên thiết bị của bạn</strong> — không có gì được gửi tới máy chủ và không có gì đến qua dịch vụ đẩy thông báo. Bạn có thể tắt bất cứ lúc nào trong cài đặt của ứng dụng, và việc từ chối quyền này không ảnh hưởng đến mọi tính năng khác. Không bao giờ có thông báo quảng cáo nào được gửi.</p>
+    <p><strong>Android:</strong> <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code> (loại thông thường), <code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> (loại phát phương tiện), <code>RECEIVE_BOOT_COMPLETED</code> (để khôi phục lời nhắc học đã hẹn giờ sau khi khởi động lại máy), và quyền lúc chạy trên Android 13+ <code>POST_NOTIFICATIONS</code> (dùng để hiển thị lời nhắc "Câu hôm nay" hằng ngày — thẻ đang phát hiển thị khi phát âm thanh là thông báo phiên phương tiện, xuất hiện bất kể quyền này). Không có quyền nguy hiểm nào khác được yêu cầu, và không có thông báo quảng cáo nào được gửi.</p>
 
     <h2>6. Chuyển văn bản thành giọng nói</h2>
     <p>Tính năng đọc bài báo và âm thanh câu sử dụng công cụ TTS chạy trên thiết bị của hệ điều hành (iOS AVSpeechSynthesizer / Android TTS) cùng các tệp MP3 đóng gói sẵn. <strong>Toàn bộ quá trình tổng hợp giọng nói diễn ra trên thiết bị</strong>; không có âm thanh nào được gửi tới dịch vụ TTS đám mây.</p>
